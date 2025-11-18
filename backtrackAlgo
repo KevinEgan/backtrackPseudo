@@ -1,0 +1,20 @@
+function routePacket(fabric, start, goal):
+
+   rows = number of rows in fabric
+
+   cols = number of columns in fabric
+
+   
+
+   visited = 2D array initialized to false
+
+   
+
+   if backtrack(start.row, start.col):
+
+
+       return true  // valid route found
+
+   else
+
+       return false // no valid route

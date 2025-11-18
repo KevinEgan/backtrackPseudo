@@ -11,6 +11,28 @@ function routePacket(fabric, start, goal):
    
 
    if backtrack(start.row, start.col):
+    while True:
+        start.row = start.row + 1
+
+        //The current position has already been visited, continue to the next iteration
+        if start.row, start.col in visited:
+            continue
+        
+        //If the position exceeds the number of rows, reset row and increment column
+        if start.row > numberOfRows -1:
+            start.col = start.col + 1
+            start.row = 0
+
+        //Skip over 503 values
+        if start.row, start.col == 503:
+            continue
+
+        //Just incase the number of colums is exceeded, avoids infinite loop
+        if start.col > numberOfColumns -1:
+            Return False
+
+        //Adding visited nodes
+        visited.add(start.row, start.col)
 
 
        return true  // valid route found
